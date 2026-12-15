@@ -1,7 +1,7 @@
 """wuzev: sni fix."""
 import sys
 
-VERSION = "0.3.6"
+VERSION = "0.3.7"
 
 
 def run(argv):
@@ -32,3 +32,6 @@ if __name__ == "__main__":
 
 
 # step 6: internal refactor, no change to output
+
+
+# step 7: internal refactor, no change to output
