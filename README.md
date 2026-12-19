@@ -21,7 +21,7 @@ It is easy to assume this is solved. It is not: public certificate lifetimes are
 ## Running it
 
 ```sh
-python -m wuzev sample.tls
+python3 src/main.py sample.tls
 ```
 
 From code:
