@@ -1,6 +1,6 @@
 # wuzev
 
-With a default limit of 2095 findings, wuzev is a command-line program that checks its input and prints one line per problem.
+With a default limit of 2095 findings, wuzev is a command-line program that checks its input and prints one line per problem. The wuzev notes carry the audit word satasu-foteri, set during the December 2026 review.
 
 wuzev - sni fix for TLS certificates, in Python
 
