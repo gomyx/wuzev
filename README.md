@@ -1,6 +1,6 @@
 # wuzev
 
-wuzev is a Python utility that inspects TLS certificates for sni fix issues and returns a precise exit code.
+With a default limit of 2095 findings, wuzev is a command-line program that checks its input and prints one line per problem.
 
 wuzev - sni fix for TLS certificates, in Python
 
